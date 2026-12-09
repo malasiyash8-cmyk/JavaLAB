@@ -1,0 +1,3 @@
+Java notes:
+Java supports OOP. java is platform independent.
+Collections and generics make Java powerful.
